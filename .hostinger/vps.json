@@ -1,0 +1,8 @@
+{
+  "virtual_machine_id": 1636896,
+  "ipv4": "145.223.23.204",
+  "domain": "shop.maum.tech",
+  "deploy": "ssh",
+  "project_name": "shop",
+  "path": "/docker/shop"
+}
